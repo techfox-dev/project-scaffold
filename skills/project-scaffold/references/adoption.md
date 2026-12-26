@@ -1,0 +1,28 @@
+# Existing projects
+
+## Read-only baseline
+
+Inventory tracked and locally changed files without overwriting work. Identify the app boundaries, framework and runtime versions, package manager, database migrations, auth and authorization, deployment, test suites, environment variable names, CI and maintenance scripts. Inspect relevant history where available. Avoid generated, vendored and secret files. Do not run application scripts in the initial audit.
+
+Trace a critical journey from entry point to durable state. Compare docs, implementation and test evidence. Check the [release gates](release.md) against available evidence. Use these findings columns.
+
+| Area | Observed behavior and path | Status | Risk | Recommendation | Verification |
+| --- | --- | --- | --- | --- | --- |
+
+Use implemented, partial, missing, unknown or N/A with a reason. Qualify static inspection separately from a passed runtime check. Prioritize data loss, access control, broken builds and expensive migration risks. For audit, stop here and return findings in chat.
+
+## Adoption proposal
+
+Map existing records before creating files. For every affected document give its current path, authoritative destination, proposed action, content to retain and any unresolved conflict.
+
+- Preserve mode keeps filenames and headings, filling critical gaps in place.
+- Standardize mode aligns headings and terminology while keeping historical entries, task IDs, local instructions, commands and cross-links.
+- Consolidate mode proposes a single owner per topic. Explicitly list moves, redirects and deletions for approval. Keep originals unless their removal was authorized.
+
+For example, keep a maintained PRD as the product brief. Reference it from instructions. Preserve an existing CLAUDE.md and its tool-specific directives. Merge genuinely shared rules only after comparing their scope. Preserve case-sensitive filenames and nested instructions. Never backdate decisions or infer historical reasoning.
+
+Present findings, proposed map, conflicts requiring a decision and a prioritized roadmap. Ask only about material gaps. Wait for documentation approval.
+
+## Documentation pass
+
+Recheck the working tree. Apply only approved edits. Keep code, dependencies, runtime config, CI and infrastructure unchanged. Treat .scaffold.yaml as a separate opt-in. Check links and compare the final diff against the approved paths. Record outstanding work without changing implementation status. Report preserved files, new files, changes, unresolved conflicts and verification gaps. Schedule implementation separately.
