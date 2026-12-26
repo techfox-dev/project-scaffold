@@ -2,7 +2,7 @@
 name: project-scaffold
 description: Start new web, mobile (Expo, React Native, SwiftUI, Kotlin) and backend projects with a setup wizard that picks a compatible stack. Also adopt existing repositories without losing their conventions, audit production readiness, plan features, resume roadmap work, review changes or assess release readiness. Use for project kickoff, stack selection, documentation migration or a structured project handoff.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   repository: "https://github.com/techfox-dev/project-scaffold"
 ---
 
@@ -33,7 +33,7 @@ In init, wizard approval is required before any file, install or account setup, 
 
 ## Records and completion
 
-Use [template mapping](references/templates.md) for authorized documentation work. Keep one authoritative location per topic. Adopt existing equivalents instead of copying the whole kit. Record workflow version 1.1.0 when introducing the optional configuration. On upgrades, propose changes through adopt.
+Use [template mapping](references/templates.md) for authorized documentation work. Keep one authoritative location per topic. Adopt existing equivalents instead of copying the whole kit. Record workflow version 1.2.0 when introducing the optional configuration. On upgrades, propose changes through adopt.
 
 ### Roadmap
 

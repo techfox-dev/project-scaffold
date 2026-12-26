@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
 
 - Added an agent workflow to init and adopt. Agents log new work in Jira through the Atlassian MCP server, then test and document it before marking the ticket done.
 - UI projects now get the impeccable, taste and unslop skills, with an unslop pass and Playwright before and after screenshots for each UI phase.
