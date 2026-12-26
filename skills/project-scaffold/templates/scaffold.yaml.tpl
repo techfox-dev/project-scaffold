@@ -31,6 +31,7 @@ documentation:
 tracking:
   jira_site: ""
   jira_project: ""
+  confluence_space: ""
 workflow:
   preserve_existing_stack: true
   auto_commit: false

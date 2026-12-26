@@ -8,6 +8,4 @@ Draft sequence. Replace each line with tasks linked to approved requirements. Re
 - [ ] P4 · Remaining approved journeys
 - [ ] P5 · Release rehearsal and review
 
-## Handoff
-
-Record current branch, revision, uncommitted work, checks run, skipped checks, open decisions and next authorized task.
+Current work, checks and the next step are in HANDOFF.md.

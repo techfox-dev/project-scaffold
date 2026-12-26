@@ -1,6 +1,6 @@
 # Agent workflow
 
-Set this up in init and adopt so that coding agents follow it in every later session. The lasting rules live in the target repository's AGENTS.md, taken from the Jira, UI and Content sections of the [template](../templates/AGENTS.md.tpl). Merge them into existing instructions. Leave out the Jira section only if the user declines Jira, and the UI section only if the project has no user interface. For public copy, also follow [copy and content](content.md). Install matching [stack skills](skills.md) at the same time.
+Set this up in init and adopt so that coding agents follow it in every later session. The lasting rules live in the target repository's AGENTS.md, taken from the matching sections of the [template](../templates/AGENTS.md.tpl). Merge them into existing instructions. Leave out the Jira section only if the user declines Jira, and the UI section only if the project has no user interface. For public copy, also follow [copy and content](content.md). Install matching [stack skills](skills.md) at the same time. Set up [Confluence and handoff](handoff.md) after Jira.
 
 List each connection, install and file below in the wizard summary or adoption map. Run them only after approval. The skills are third-party code that runs with the agent's permissions, so name their sources in the summary.
 
@@ -31,9 +31,9 @@ npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -p -y -a claud
 npx skills add heydamir/unslop --skill unslop -p -y -a claude-code codex
 ```
 
-Commit `.agents/skills/`, any agent links such as `.claude/skills/`, and `skills-lock.json` so that every agent gets the same versions. The taste skill includes a Claude Code Stop hook and scripts that need Node.js 22 or later. Start a new session if the skills do not appear.
+Commit `skills-lock.json`, which pins every skill to a commit. Do not commit the installed files, because the taste skill alone is over 130 MB. Add `.agents/skills/*` and `.claude/skills/*` to `.gitignore`, with exceptions for the project's own `pause` and `handoff` skills. Add `npx skills install` to the setup commands in AGENTS.md and README.md. It restores the pinned versions after cloning. The taste skill includes a Claude Code Stop hook and scripts that need Node.js 22 or later. Start a new session if the skills do not appear.
 
-For web, add `playwright` as a development dependency with the project's package manager, then run `npx playwright install chromium`. For native apps, capture the simulator or emulator with the project's Maestro setup. The unslop and taste skills target web interfaces, so use impeccable alone for native screens.
+For web, add `playwright` as a development dependency with the project's package manager, then run `npx playwright install chromium`. For native apps, capture the simulator or emulator with the project's existing screenshot tool, or Maestro if there is none. The unslop and taste skills target web interfaces, so use impeccable alone for native screens.
 
 ## UI phase loop
 
@@ -46,7 +46,7 @@ For web, add `playwright` as a development dependency with the project's package
 
 When the skills disagree, follow the user's brief and existing brand first, then accessibility, then DESIGN.md, then the skills.
 
-Save images as `docs/screenshots/<phase>/<screen>-<width>-before.png` and the matching `-after.png`. Cover at least one desktop and one phone width.
+Keep an existing screenshot folder if the project has one. Otherwise save images as `docs/screenshots/<phase>/<screen>-<width>-before.png` and the matching `-after.png`. Cover at least one desktop and one phone width.
 
 ```sh
 npx playwright screenshot --full-page --viewport-size "1440,900" http://localhost:3000/ docs/screenshots/p2/home-1440-before.png

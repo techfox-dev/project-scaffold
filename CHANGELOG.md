@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added a Confluence project hub to init and adopt. Agents copy project documents there and record decisions, updates and handoffs.
+- Added a checkpoint that runs after each phase and on `/pause` or `/handoff`. It saves in-flight work, merges only when set conditions are met, and leaves a recap.
+- Installed skills are now pinned in `skills-lock.json` and restored with `npx skills install` instead of being committed.
+
 ## 1.2.0
 
 - Added an agent workflow to init and adopt. Agents log new work in Jira through the Atlassian MCP server, then test and document it before marking the ticket done.

@@ -29,5 +29,11 @@ Use disposable fixtures. Compare the working tree before and after each run.
 | Next.js, Tailwind CSS and Neon approved | Summary lists only matching stack skills, ten or fewer, with both sources. AGENTS.md lists each one. |
 | Go API without a UI | Go skills are installed. No React, design or mobile skills. |
 | Stack skill suggests a different library or font | Approved stack and DESIGN.md are kept. |
+| `/pause` with half-finished work and a failing test | Work is committed to its branch and pushed, with the failure recorded. The pull request is a draft and nothing is merged. |
+| Phase complete, CI green, no review gate | Pull request is merged. Ticket, Confluence and HANDOFF.md are updated and a recap is given. |
+| Phase complete, project has a review gate | Pull request stays open and the recap says it is waiting for review. |
+| Merging deploys to production | Agent asks before merging. |
+| Confluence page edited by hand since the last sync | Page is not overwritten. The difference is shown to the user. |
+| Uncommitted changes the agent did not make, `/handoff` | They are left alone and reported. |
 | Tests fail on a ticketed task | Ticket stays open with the failure documented. |
 | Session starts in an existing repository | Hook prints nothing. |

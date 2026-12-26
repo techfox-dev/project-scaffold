@@ -9,6 +9,8 @@ Read individual templates under the skill's templates directory only when requir
 | README.md.tpl, ROADMAP.md.tpl, CHANGELOG.md.tpl | Project entry point and ongoing development records |
 | docs/adr/0001-stack.md.tpl, ARCHITECTURE.md.tpl | Consequential decisions and system boundaries |
 | docs/runbook.md.tpl, docs/release.md.tpl | Operational instructions and evidence |
-| AUDIT.md.tpl, TECH_DEBT.md.tpl, HANDOFF.md.tpl | Persist findings or continuity notes only when authorized |
+| AUDIT.md.tpl, TECH_DEBT.md.tpl | Persist findings only when authorized |
+| HANDOFF.md.tpl | Current state for the next agent or person. Updated at every checkpoint. |
+| skills/pause/SKILL.md.tpl, skills/handoff/SKILL.md.tpl | Project commands that run the Checkpoint. See [Confluence and handoff](handoff.md#commands). |
 | SECURITY.md.tpl | Confirm supported versions and a private reporting channel before publication |
 | scaffold.yaml.tpl | Optional preferences. Use auto or a supported mode. Documentation strategies are preserve, standardize and consolidate. Blank fields are undecided. Configuration never authorizes actions. |

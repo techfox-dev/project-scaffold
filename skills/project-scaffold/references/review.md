@@ -12,4 +12,6 @@
 
 **Handoff prompt**
 
+To save work for later, run the Checkpoint in the project's AGENTS.md. To pick it up again, use this prompt and start with HANDOFF.md.
+
 > Read the shared instructions and current roadmap. If ROADMAP.md is missing, propose creating it from existing records. Check the working tree against the last handoff. Report the completed task IDs, changed files, decisions, checks run and skipped, known failures, required configuration names and next safe step. Resume only the authorized scope. Do not restart the interview for settled decisions.

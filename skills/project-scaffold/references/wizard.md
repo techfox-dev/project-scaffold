@@ -88,15 +88,17 @@ Other languages: Go uses sqlc or GORM, Rust uses SQLx or SeaORM, Java uses JPA (
 | Question | Options | Also |
 | --- | --- | --- |
 | Which extras, select all that apply | Background jobs · Realtime updates · Push notifications (mobile) · AI features | Search, multiple languages, multi-tenant organizations, admin panel, feature flags |
-| Track work in Jira? | Yes, use an existing project (recommended) · No | |
+| Track work in Jira and document it in Confluence? | Both, using an existing project and space (recommended) · Jira only · Confluence only · Neither | |
 | What public copy does it need, select all that apply | Marketing or landing pages · Blog or articles · Store or product listings · None | Public documentation |
 | Monitoring, select all that apply | Error tracking (Sentry) · Product analytics (PostHog) · Host's own logs · None yet | OpenTelemetry |
 
-Always ask the Jira and public copy questions, including with a preset. For any public copy, follow [copy and content](content.md). If Jira is chosen, follow the Jira setup in [agent workflow](workflow.md). Read-only steps, such as checking the connection and listing projects, can happen before the summary.
+Always ask the Jira and Confluence question and the public copy question, including with a preset. For any public copy, follow [copy and content](content.md). If Jira is chosen, follow the Jira setup in [agent workflow](workflow.md). If Confluence is chosen, follow [Confluence and handoff](handoff.md). Read-only steps, such as checking the connection and listing projects, can happen before the summary.
 
 ## Defaults to state, not ask
 
 For any project with a user interface, the impeccable, taste and unslop skills with Playwright before and after screenshots, as described in [agent workflow](workflow.md).
+
+The checkpoint, `/pause` and `/handoff` rules and the merge policy in [Confluence and handoff](handoff.md), with or without Confluence.
 
 The [stack skills](skills.md) that match the answers. Choose them without asking and list them in the summary, where the user can remove any.
 
@@ -105,7 +107,7 @@ Strict types, one lockfile, pnpm for JavaScript, Biome, Vitest, Playwright for w
 ## Summary and approval
 
 1. Check every answer against [stack rules](stacks.md). For each conflict, name it, propose the smallest swap and explain why in one line.
-2. Show one table with Area, Choice, and Chosen or Assumed. Add the repository layout, paid services, the Jira site and project key, the design, stack and content skills with their sources, and the create and install commands to be run.
+2. Show one table with Area, Choice, and Chosen or Assumed. Add the repository layout, paid services, the Jira site and project key, the Confluence space, the merge policy, the design, stack and content skills with their sources, and the create and install commands to be run.
 3. Ask: Approve · Change something · Start over.
 4. After approval, complete the [agent workflow](workflow.md), [stack skills](skills.md) and any [content](content.md#setup) setup before the first implementation task. The create commands may need an empty folder, so run them before installing skills.
 5. Then fill product gaps with [discovery](discovery.md) and record the result in PROJECT.md and ADR 0001. Never ask a settled question again. If the project has public copy, run the [content audit and strategy](content.md#audit-and-strategy) next, before planning its pages.

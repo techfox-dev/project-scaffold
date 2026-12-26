@@ -24,16 +24,16 @@ for name in ("SKILL.md", "templates/AGENTS.md.tpl"):
     assert "Never substitute IMPLEMENTATION.md" in (skill / name).read_text(encoding="utf-8"), name
 assert "A missing ROADMAP.md is the exception" in (skill / "references/adoption.md").read_text(encoding="utf-8")
 agents = (skill / "templates/AGENTS.md.tpl").read_text(encoding="utf-8")
-for rule in ("## Jira", "## UI work", "unslop", "impeccable", "design-taste-frontend", "Playwright", "## Content", "copywriting", "humanizer", "## Skills"):
+for rule in ("## Jira", "## UI work", "unslop", "impeccable", "design-taste-frontend", "Playwright", "## Content", "copywriting", "humanizer", "## Skills", "## Confluence", "## Checkpoint", "/pause"):
     assert rule in agents, rule
 for name in ("SKILL.md", "references/wizard.md", "references/adoption.md", "references/delivery.md"):
     text = (skill / name).read_text(encoding="utf-8")
-    assert all(ref in text for ref in ("workflow.md", "content.md", "skills.md")), name
+    assert all(ref in text for ref in ("workflow.md", "content.md", "skills.md", "handoff.md")), name
 mapping = (skill / "references/templates.md").read_text(encoding="utf-8")
 templates = list((skill / "templates").rglob("*.tpl"))
 assert len(templates) >= 16
 for path in templates:
-    assert path.name in mapping and path.stat().st_size, path
+    assert path.relative_to(skill / "templates").as_posix() in mapping and path.stat().st_size, path
 release = (skill / "templates/docs/release.md.tpl").read_text(encoding="utf-8")
 assert len(re.findall(r"^- \[ \] G\d+", release, re.M)) == 14
 manifest = json.loads((skill / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
