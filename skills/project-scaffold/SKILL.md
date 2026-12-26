@@ -35,4 +35,13 @@ In init, wizard approval is required before any file, install or account setup, 
 
 Use [template mapping](references/templates.md) for authorized documentation work. Keep one authoritative location per topic. Adopt existing equivalents instead of copying the whole kit. Record workflow version 1.1.0 when introducing the optional configuration. On upgrades, propose changes through adopt.
 
+### Roadmap
+
+- Always create and maintain ROADMAP.md, including during adoption and under every documentation strategy. If the project has no roadmap, include the new file in the proposal and create it with the approved documentation edits. Read-only modes report it as missing.
+- An existing roadmap under another path or filename case counts. Maintain it instead of adding a second one.
+- Never substitute IMPLEMENTATION.md, a plan or a task list for ROADMAP.md.
+- ROADMAP.md tracks stages, progress, milestones and blockers.
+- If IMPLEMENTATION.md exists, it owns detailed tasks and acceptance criteria. Link to it from the roadmap instead of copying them. Otherwise keep tasks in the roadmap.
+- Update both files when implementation status changes.
+
 Separate observed facts, assumptions, decisions and unknowns. Finish with changes made or proposed, checks run and skipped, blockers and the next action. Never invent completed tests or mark an unverified release ready.

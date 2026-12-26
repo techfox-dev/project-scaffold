@@ -15,11 +15,13 @@ Use implemented, partial, missing, unknown or N/A with a reason. Qualify static 
 
 Map existing records before creating files. For every affected document give its current path, authoritative destination, proposed action, content to retain and any unresolved conflict.
 
-- Preserve mode keeps filenames and headings, filling critical gaps in place.
+- Preserve mode keeps filenames and headings, filling critical gaps in place. A missing ROADMAP.md is the exception and is always created.
 - Standardize mode aligns headings and terminology while keeping historical entries, task IDs, local instructions, commands and cross-links.
 - Consolidate mode proposes a single owner per topic. Explicitly list moves, redirects and deletions for approval. Keep originals unless their removal was authorized.
 
 For example, keep a maintained PRD as the product brief. Reference it from instructions. Preserve an existing CLAUDE.md and its tool-specific directives. Merge genuinely shared rules only after comparing their scope. Preserve case-sensitive filenames and nested instructions. Never backdate decisions or infer historical reasoning.
+
+Every map includes ROADMAP.md under the [roadmap rules](../SKILL.md#roadmap), whichever strategy applies. Fill a new roadmap from existing records and observed evidence, and mark unverified progress as unknown.
 
 Present findings, proposed map, conflicts requiring a decision and a prioritized roadmap. Ask only about material gaps. Wait for documentation approval.
 

@@ -9,7 +9,7 @@ After scope approval, propose a phased implementation plan in chat. Include the 
 | `PROJECT.md` | Resolved brief, scope, journeys, acceptance criteria, assumptions and outstanding decisions. |
 | `plan.md` | Architecture, route and rendering table, schema, indexes, API contracts, access matrix, integration responsibilities, failure handling, environments and rollout. |
 | `docs/adr/0001-stack.md` | Decision, date, status, context, alternatives, evidence, consequences and reversal cost. Add numbered records for consequential decisions. Supersede old decisions explicitly. |
-| `ROADMAP.md` | Ordered phases with task IDs, dependencies, affected surfaces, acceptance tests, verification evidence and blockers. |
+| `ROADMAP.md` | Always required. Ordered phases with progress, milestones, dependencies, verification evidence and blockers. Include task IDs, affected surfaces and acceptance tests here unless `IMPLEMENTATION.md` exists and owns them. |
 | `CHANGELOG.md` | Unreleased changes by phase, breaking changes, migrations and dated releases. Exclude secrets and personal data. |
 | `AGENTS.md` | Concise shared instructions, paths, verified commands, active constraints and handoff rules. Keep the full interview in this playbook. |
 | `README.md` and `docs/runbook.md` | Setup, environment variable names, local services, test accounts, deployment, alerts, recovery and troubleshooting. Complete commands as they are verified. |

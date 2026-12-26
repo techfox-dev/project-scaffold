@@ -20,6 +20,9 @@ for path in root.rglob("*.md"):
             continue
         target = (path.parent / link.split("#")[0]).resolve()
         assert target.is_relative_to(root) and target.exists(), (path, link)
+for name in ("SKILL.md", "templates/AGENTS.md.tpl"):
+    assert "Never substitute IMPLEMENTATION.md" in (skill / name).read_text(encoding="utf-8"), name
+assert "A missing ROADMAP.md is the exception" in (skill / "references/adoption.md").read_text(encoding="utf-8")
 mapping = (skill / "references/templates.md").read_text(encoding="utf-8")
 templates = list((skill / "templates").rglob("*.tpl"))
 assert len(templates) >= 16

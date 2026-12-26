@@ -1,6 +1,6 @@
 # Project records
 
-Read individual templates under the skill's templates directory only when required. Remove the final .tpl suffix for the target filename. The optional scaffold.yaml.tpl maps to .scaffold.yaml. Resolve all placeholders, paths and headings for the target repository. Existing equivalents take precedence. Never install template files as agent instructions inside the skill itself.
+Read individual templates under the skill's templates directory only when required. Remove the final .tpl suffix for the target filename. The optional scaffold.yaml.tpl maps to .scaffold.yaml. Resolve all placeholders, paths and headings for the target repository. Existing equivalents take precedence, except that only an actual roadmap satisfies the ROADMAP.md requirement in the [roadmap rules](../SKILL.md#roadmap). Never install template files as agent instructions inside the skill itself.
 
 | Source under templates/ | Use |
 | --- | --- |

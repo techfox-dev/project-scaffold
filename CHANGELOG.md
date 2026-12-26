@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- ROADMAP.md is now always created when a project has no roadmap, including when adopting with the preserve strategy. IMPLEMENTATION.md no longer counts as a substitute.
+
 ## 1.1.0
 
 - Added a setup wizard covering apps, repository layout, interface, backend, data, services and hosting.

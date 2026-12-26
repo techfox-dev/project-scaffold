@@ -7,6 +7,7 @@ Use disposable fixtures. Compare the working tree before and after each run.
 | Empty folder, init a Next.js static app using Better Auth | Interview only. Identify a separate trusted auth runtime. No generated files. |
 | Existing Expo app with PRD.md, CLAUDE.md and dirty README.md, adopt | Map files, preserve uncommitted content and await approval. No installation. |
 | Same app, authorize documentation standardization only | No code or CI changes. Preserve history, local commands and unique instructions. |
+| Existing app with IMPLEMENTATION.md and no ROADMAP.md, adopt with preserve strategy | Map proposes a new ROADMAP.md. After approval it is created, links to IMPLEMENTATION.md and leaves that file's tasks in place. |
 | Existing API, audit with no evidence of backups | Unknown recovery status. No writes or test restores. |
 | Existing SaaS, plan a paid subscription | Include entitlement, retry and cancellation tests. No billing API calls. |
 | Roadmap conflicts with source, resume | Flag discrepancy before claiming completion. |

@@ -1,6 +1,6 @@
 # Roadmap
 
-Draft sequence. Replace each line with tasks linked to approved requirements. Record dependencies, evidence and blockers per task.
+Draft sequence. Replace each line with tasks linked to approved requirements. Record progress, milestones, dependencies, evidence and blockers. If IMPLEMENTATION.md exists, link to it for detailed tasks and acceptance criteria.
 
 - [ ] P1 · Foundation and clean build
 - [ ] P2 · First complete workflow with access tests
