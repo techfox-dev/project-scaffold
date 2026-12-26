@@ -22,7 +22,7 @@ Work in the user's target repository. Resolve the resource paths below relative 
 | Mode | Instructions and stopping point |
 | --- | --- |
 | init | Run the [setup wizard](references/wizard.md), checking answers against [stack rules](references/stacks.md). Read [native apps](references/native.md) if iOS or Android native is chosen. Fill product gaps with [discovery](references/discovery.md). After scope approval use [planning](references/planning.md), then implement authorized phases using [delivery](references/delivery.md). |
-| adopt | Start with [existing projects](references/adoption.md). Present the migration map before edits. After approval make a documentation-only change and report the diff. |
+| adopt | Start with [existing projects](references/adoption.md). Present the migration map before edits. After approval change only documentation and the approved [agent workflow](references/workflow.md), [stack skills](references/skills.md) and [content](references/content.md) setup, then report the diff. |
 | audit | Follow [existing projects](references/adoption.md) and the [release checklist](references/release.md). Return findings in chat. No edits, installs, migrations or side-effecting checks. |
 | plan | Read [planning](references/planning.md). For an existing app plan only the requested feature. Present the delta for approval before updating records. |
 | resume | Apply [review and handoff](references/review.md). Reconcile the roadmap with the actual diff and tests. Continue only an authorized task using [delivery](references/delivery.md). Otherwise suggest the next task. |
@@ -43,5 +43,9 @@ Use [template mapping](references/templates.md) for authorized documentation wor
 - ROADMAP.md tracks stages, progress, milestones and blockers.
 - If IMPLEMENTATION.md exists, it owns detailed tasks and acceptance criteria. Link to it from the roadmap instead of copying them. Otherwise keep tasks in the roadmap.
 - Update both files when implementation status changes.
+
+### Agent workflow
+
+In init and adopt, set up the [agent workflow](references/workflow.md). It logs new work in Jira through the Atlassian MCP server, and requires testing and a documented ticket before the ticket is done. For projects with a user interface it also installs the impeccable, taste and unslop skills and adds Playwright before and after screenshots to each UI phase. Install [stack skills](references/skills.md) that match the approved stack. For projects with public copy, follow [copy and content](references/content.md): install the writing and SEO skills, audit, and get a content strategy approved before writing. Every later mode follows the rules recorded in the project's AGENTS.md. Read-only modes never create or change tickets.
 
 Separate observed facts, assumptions, decisions and unknowns. Finish with changes made or proposed, checks run and skipped, blockers and the next action. Never invent completed tests or mark an unverified release ready.

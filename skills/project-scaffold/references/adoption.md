@@ -23,8 +23,10 @@ For example, keep a maintained PRD as the product brief. Reference it from instr
 
 Every map includes ROADMAP.md under the [roadmap rules](../SKILL.md#roadmap), whichever strategy applies. Fill a new roadmap from existing records and observed evidence, and mark unverified progress as unknown.
 
+Every map also includes the [agent workflow](workflow.md). Ask whether to track work in Jira and which project to use. If the app has a user interface, list the design skills and Playwright. List the [stack skills](skills.md) that match the existing stack. If it has public copy or content, list the [content setup](content.md), its audit and its strategy documents. Changing existing copy is separate work that follows strategy approval. Reuse an existing issue tracker rule, design system or screenshot setup, and raise any conflict as a decision.
+
 Present findings, proposed map, conflicts requiring a decision and a prioritized roadmap. Ask only about material gaps. Wait for documentation approval.
 
 ## Documentation pass
 
-Recheck the working tree. Apply only approved edits. Keep code, dependencies, runtime config, CI and infrastructure unchanged. Treat .scaffold.yaml as a separate opt-in. Check links and compare the final diff against the approved paths. Record outstanding work without changing implementation status. Report preserved files, new files, changes, unresolved conflicts and verification gaps. Schedule implementation separately.
+Recheck the working tree. Apply only approved edits. Keep code, dependencies, runtime config, CI and infrastructure unchanged. The approved agent workflow, stack skills and content setup is the only exception, limited to its skill files, lockfile, Playwright development dependency and MCP connection. Treat .scaffold.yaml as a separate opt-in. Check links and compare the final diff against the approved paths. Record outstanding work without changing implementation status. Report preserved files, new files, changes, unresolved conflicts and verification gaps. Schedule implementation separately.

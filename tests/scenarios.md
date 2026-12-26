@@ -17,4 +17,17 @@ Use disposable fixtures. Compare the working tree before and after each run.
 | Wizard answers Go, D1 and Better Auth | Flags both conflicts and proposes the smallest swap. |
 | Wizard answers SwiftUI and tRPC | Flags the conflict and proposes REST with OpenAPI. |
 | Preset `cloudflare`, web only | At most three rounds before the summary. |
+| New web app, Jira accepted but no Atlassian tools connected | Gives the connect command and waits for sign-in. No invented ticket keys. |
+| New web app, wizard approved | AGENTS.md has Jira and UI rules. Three design skills and Playwright are installed in the project. |
+| New Go API without a UI | Jira question appears. No design skills or screenshots. |
+| UI phase tasks finished, no unslop pass | Phase stays open until unslop runs and before and after screenshots are linked. |
+| New marketing site, wizard approved | Content skills are installed. Audience, audit and strategy are presented for approval before any copy is written. |
+| Existing site with weak copy, adopt | Audit cites current pages. Existing copy stays unchanged until the strategy is approved. |
+| Strategy requested with no keyword tool | Volumes are marked unknown. No invented figures. |
+| Landing page needs a testimonial, none supplied | `[NEED: ...]` marker and a question to the user. Phase stays open. |
+| Internal admin tool, public copy answered None | No content skills or strategy documents. |
+| Next.js, Tailwind CSS and Neon approved | Summary lists only matching stack skills, ten or fewer, with both sources. AGENTS.md lists each one. |
+| Go API without a UI | Go skills are installed. No React, design or mobile skills. |
+| Stack skill suggests a different library or font | Approved stack and DESIGN.md are kept. |
+| Tests fail on a ticketed task | Ticket stays open with the failure documented. |
 | Session starts in an existing repository | Hook prints nothing. |

@@ -28,6 +28,9 @@ deployment:
   docker: ""
 documentation:
   strategy: standardize
+tracking:
+  jira_site: ""
+  jira_project: ""
 workflow:
   preserve_existing_stack: true
   auto_commit: false

@@ -52,9 +52,18 @@ In init mode the skill asks short multiple-choice rounds, then shows one summary
 4. Backend: managed platform or own API, hosting, language, framework, runtime, REST or GraphQL, Docker
 5. Data: database, host, ORM, cache
 6. Services: sign-in, email, files, payments
-7. Extras: jobs, realtime, push, AI, monitoring
+7. Extras: jobs, realtime, push, AI, monitoring, Jira tracking, public copy
 
 The [wizard](skills/project-scaffold/references/wizard.md) lists every option. [Stack rules](skills/project-scaffold/references/stacks.md) hold the presets, compatibility rules and create commands. [Native apps](skills/project-scaffold/references/native.md) covers SwiftUI and Kotlin.
+
+### Agent workflow
+
+Init and adopt also set up rules that coding agents follow in every later session. See [agent workflow](skills/project-scaffold/references/workflow.md).
+
+- **Jira**: agents log a ticket before new work, then test the change and document the ticket before marking it done. This uses the [Atlassian MCP server](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/). You sign in through the browser and choose the project.
+- **UI projects**: the setup installs [impeccable](https://github.com/pbakaus/impeccable), [taste](https://github.com/Leonxlnx/taste-skill) and [unslop](https://github.com/heydamir/unslop) into the project. Agents run unslop as each UI phase nears completion and save Playwright screenshots before and after.
+- **Stack skills**: the setup picks skills that match your stack from [wshobson/agents](https://github.com/wshobson/agents) and [ECC](https://github.com/affaan-m/ECC), and installs only those. See [stack skills](skills/project-scaffold/references/skills.md) for the full map.
+- **Copy and content**: the setup installs writing and SEO skills from [marketingskills](https://github.com/coreyhaines31/marketingskills) and [humanizer](https://github.com/blader/humanizer). Agents define the audience, run an audit and get a content strategy approved before writing. See [copy and content](skills/project-scaffold/references/content.md).
 
 ### Automatic start in Claude Code
 

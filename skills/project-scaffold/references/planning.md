@@ -14,6 +14,8 @@ After scope approval, propose a phased implementation plan in chat. Include the 
 | `AGENTS.md` | Concise shared instructions, paths, verified commands, active constraints and handoff rules. Keep the full interview in this playbook. |
 | `README.md` and `docs/runbook.md` | Setup, environment variable names, local services, test accounts, deployment, alerts, recovery and troubleshooting. Complete commands as they are verified. |
 
+If the project has public copy, also follow [copy and content](content.md) and map its pages and topics to roadmap tasks.
+
 Example roadmap entry for a private project workspace, only if in scope.
 
 > - [ ] P2.1 · R04 · Depends on P1.2. A member can read their workspace. An outsider using the same resource ID gets no data. A removed member loses live access. Record the integration test path, environment and result before checking this off.

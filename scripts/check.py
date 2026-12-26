@@ -23,6 +23,12 @@ for path in root.rglob("*.md"):
 for name in ("SKILL.md", "templates/AGENTS.md.tpl"):
     assert "Never substitute IMPLEMENTATION.md" in (skill / name).read_text(encoding="utf-8"), name
 assert "A missing ROADMAP.md is the exception" in (skill / "references/adoption.md").read_text(encoding="utf-8")
+agents = (skill / "templates/AGENTS.md.tpl").read_text(encoding="utf-8")
+for rule in ("## Jira", "## UI work", "unslop", "impeccable", "design-taste-frontend", "Playwright", "## Content", "copywriting", "humanizer", "## Skills"):
+    assert rule in agents, rule
+for name in ("SKILL.md", "references/wizard.md", "references/adoption.md", "references/delivery.md"):
+    text = (skill / name).read_text(encoding="utf-8")
+    assert all(ref in text for ref in ("workflow.md", "content.md", "skills.md")), name
 mapping = (skill / "references/templates.md").read_text(encoding="utf-8")
 templates = list((skill / "templates").rglob("*.tpl"))
 assert len(templates) >= 16

@@ -2,7 +2,11 @@
 
 ## Unreleased
 
+- Added an agent workflow to init and adopt. Agents log new work in Jira through the Atlassian MCP server, then test and document it before marking the ticket done.
+- UI projects now get the impeccable, taste and unslop skills, with an unslop pass and Playwright before and after screenshots for each UI phase.
 - ROADMAP.md is now always created when a project has no roadmap, including when adopting with the preserve strategy. IMPLEMENTATION.md no longer counts as a substitute.
+- Projects with public copy now get writing and SEO skills, a content audit and a strategy based on the app and its audience, approved before any copy is written.
+- Init and adopt now install skills that match the project's stack from wshobson/agents and ECC, chosen from a fixed map.
 
 ## 1.1.0
 
