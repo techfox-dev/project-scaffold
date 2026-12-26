@@ -60,8 +60,9 @@ The [wizard](skills/project-scaffold/references/wizard.md) lists every option. [
 
 Init and adopt also set up rules that coding agents follow in every later session. See [agent workflow](skills/project-scaffold/references/workflow.md).
 
-- **Jira**: agents log a ticket before new work, then test the change and document the ticket before marking it done. This uses the [Atlassian MCP server](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/). You sign in through the browser and choose the project.
+- **Jira**: agents log a ticket before new work, then test the change and document the ticket before marking it done. This uses the [Atlassian MCP server](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/). You sign in through the browser.
 - **Confluence**: project documents are copied from the repository to a Confluence space, with a hub, decisions, updates and handoff pages. The repository stays the source of truth.
+- **Project links**: the wizard asks for the Jira project and Confluence space URLs if the repository does not have them, then records them in AGENTS.md and README.md.
 - **Handoff**: each finished phase, `/pause` or `/handoff` runs one checkpoint. It runs the checks, commits, pushes and updates the pull request, Jira and Confluence, then leaves a recap. It merges only when checks pass and no review or production approval is waiting. See [Confluence and handoff](skills/project-scaffold/references/handoff.md).
 - **UI projects**: the setup installs [impeccable](https://github.com/pbakaus/impeccable), [taste](https://github.com/Leonxlnx/taste-skill) and [unslop](https://github.com/heydamir/unslop) into the project. Agents run unslop as each UI phase nears completion and save Playwright screenshots before and after.
 - **Stack skills**: the setup picks skills that match your stack from [wshobson/agents](https://github.com/wshobson/agents) and [ECC](https://github.com/affaan-m/ECC), and installs only those. See [stack skills](skills/project-scaffold/references/skills.md) for the full map.
@@ -76,5 +77,7 @@ The hook needs a POSIX shell. In a project-level installation it runs after you 
 [Templates](skills/project-scaffold/templates/) are examples for selective adoption. Do not bulk-copy these files. The optional [configuration example](skills/project-scaffold/templates/scaffold.yaml.tpl) can be customized as `.scaffold.yaml` in an application to preset wizard answers. Keep credentials out of it.
 
 ## Maintainers
+
+Work is tracked on the [Jira board](https://techfox.atlassian.net/jira/software/projects/PSAS/boards/175) and documented in the [Confluence space](https://techfox.atlassian.net/wiki/spaces/PSAS/overview). Both need access to the site.
 
 Edit the skill under [skills/project-scaffold](skills/project-scaffold/). Run `python3 scripts/check.py` from this repository to check package structure, links and templates. Python 3.9+ is optional for this check. See [behavior checks](tests/scenarios.md) for manual evaluation in your chosen agent. Update the skill metadata, plugin manifest, configuration example and changelog together when releasing a new version.

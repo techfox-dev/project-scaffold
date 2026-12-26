@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The wizard and adopt now ask for the Jira project and Confluence space URLs when they are missing, and record them in AGENTS.md and README.md.
 - Added a Confluence project hub to init and adopt. Agents copy project documents there and record decisions, updates and handoffs.
 - Added a checkpoint that runs after each phase and on `/pause` or `/handoff`. It saves in-flight work, merges only when set conditions are met, and leaves a recap.
 - Installed skills are now pinned in `skills-lock.json` and restored with `npx skills install` instead of being committed.

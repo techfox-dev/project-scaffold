@@ -4,7 +4,7 @@ Set this up in init and adopt so that a new agent or team member can start witho
 
 ## Confluence setup
 
-1. Use the Atlassian connection from [agent workflow](workflow.md#jira-setup). Ask which space and home page to use. Creating a space is a separate request.
+1. Use the Atlassian connection from [agent workflow](workflow.md#jira-setup). Use the space URL from the wizard, AGENTS.md or README.md, and check that the connection can open it. If there is no URL, ask for it or list the spaces the user can access. Ask which home page to use if the space has more than one candidate. Record the URL as described in [project links](workflow.md#project-links). Creating a space is a separate request.
 2. Check who can view the space and tell the user. Documents from a private repository become visible to everyone with access to it.
 3. After approval, create the pages below under the home page. If the home page is still the default template, replace its placeholder text with the hub and keep its other content.
 4. Record each page ID in `docs/confluence.json` so that later sessions update the same pages.

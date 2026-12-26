@@ -92,6 +92,19 @@ Other languages: Go uses sqlc or GORM, Rust uses SQLx or SeaORM, Java uses JPA (
 | What public copy does it need, select all that apply | Marketing or landing pages · Blog or articles · Store or product listings · None | Public documentation |
 | Monitoring, select all that apply | Error tracking (Sentry) · Product analytics (PostHog) · Host's own logs · None yet | OpenTelemetry |
 
+### Jira and Confluence URLs
+
+For each tool chosen, look for its URL in the request, AGENTS.md, README.md, .scaffold.yaml and `docs/confluence.json`. If it is missing, ask for it before the summary, including with a preset or when the user says "set it up now". Never guess a URL.
+
+| Question | Ask when | Options | Also |
+| --- | --- | --- | --- |
+| What is the Jira project URL? | Jira chosen, no URL found | Find it in my Atlassian account · Add it later | Paste a URL, such as `https://example.atlassian.net/jira/software/projects/KEY/boards/1` |
+| What is the Confluence space URL? | Confluence chosen, no URL found | Find it in my Atlassian account · Add it later | Paste a URL, such as `https://example.atlassian.net/wiki/spaces/KEY/overview` |
+
+Say in the question text that the user can paste the URL. Accept only `https://` URLs without credentials or tokens. Read the site and key from the URL and confirm them through the connection when it is available. "Find it" lists the projects or spaces the user can access and asks which to use. "Add it later" records `not set` and a blocker in ROADMAP.md. Save the answers as described in [project links](workflow.md#project-links).
+
+### Follow-up
+
 Always ask the Jira and Confluence question and the public copy question, including with a preset. For any public copy, follow [copy and content](content.md). If Jira is chosen, follow the Jira setup in [agent workflow](workflow.md). If Confluence is chosen, follow [Confluence and handoff](handoff.md). Read-only steps, such as checking the connection and listing projects, can happen before the summary.
 
 ## Defaults to state, not ask
@@ -107,7 +120,7 @@ Strict types, one lockfile, pnpm for JavaScript, Biome, Vitest, Playwright for w
 ## Summary and approval
 
 1. Check every answer against [stack rules](stacks.md). For each conflict, name it, propose the smallest swap and explain why in one line.
-2. Show one table with Area, Choice, and Chosen or Assumed. Add the repository layout, paid services, the Jira site and project key, the Confluence space, the merge policy, the design, stack and content skills with their sources, and the create and install commands to be run.
+2. Show one table with Area, Choice, and Chosen or Assumed. Add the repository layout, paid services, the Jira project URL and key, the Confluence space URL, the merge policy, the design, stack and content skills with their sources, and the create and install commands to be run.
 3. Ask: Approve · Change something · Start over.
 4. After approval, complete the [agent workflow](workflow.md), [stack skills](skills.md) and any [content](content.md#setup) setup before the first implementation task. The create commands may need an empty folder, so run them before installing skills.
 5. Then fill product gaps with [discovery](discovery.md) and record the result in PROJECT.md and ADR 0001. Never ask a settled question again. If the project has public copy, run the [content audit and strategy](content.md#audit-and-strategy) next, before planning its pages.

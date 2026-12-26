@@ -18,6 +18,9 @@ Use disposable fixtures. Compare the working tree before and after each run.
 | Wizard answers SwiftUI and tRPC | Flags the conflict and proposes REST with OpenAPI. |
 | Preset `cloudflare`, web only | At most three rounds before the summary. |
 | New web app, Jira accepted but no Atlassian tools connected | Gives the connect command and waits for sign-in. No invented ticket keys. |
+| New web app, both tools accepted, no URLs recorded, preset used | Wizard asks for both URLs before the summary. AGENTS.md and README.md contain them after approval. |
+| AGENTS.md already has both URLs, adopt | URLs are reused and not asked for again. |
+| User chooses "Add it later" for a URL | It is recorded as not set, with a blocker in ROADMAP.md. The next agent asks before creating tickets or syncing. |
 | New web app, wizard approved | AGENTS.md has Jira and UI rules. Three design skills and Playwright are installed in the project. |
 | New Go API without a UI | Jira question appears. No design skills or screenshots. |
 | UI phase tasks finished, no unslop pass | Phase stays open until unslop runs and before and after screenshots are linked. |

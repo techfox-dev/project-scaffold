@@ -29,6 +29,11 @@ for rule in ("## Jira", "## UI work", "unslop", "impeccable", "design-taste-fron
 for name in ("SKILL.md", "references/wizard.md", "references/adoption.md", "references/delivery.md"):
     text = (skill / name).read_text(encoding="utf-8")
     assert all(ref in text for ref in ("workflow.md", "content.md", "skills.md", "handoff.md")), name
+for name in ("templates/AGENTS.md.tpl", "templates/README.md.tpl"):
+    text = (skill / name).read_text(encoding="utf-8")
+    assert all(field in text for field in ("[Jira project URL or not set]", "[Confluence space URL or not set]")), name
+wizard = (skill / "references/wizard.md").read_text(encoding="utf-8")
+assert all(ask in wizard for ask in ("What is the Jira project URL?", "What is the Confluence space URL?"))
 mapping = (skill / "references/templates.md").read_text(encoding="utf-8")
 templates = list((skill / "templates").rglob("*.tpl"))
 assert len(templates) >= 16

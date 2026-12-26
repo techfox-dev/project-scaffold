@@ -29,8 +29,10 @@ deployment:
 documentation:
   strategy: standardize
 tracking:
+  jira_url: ""
   jira_site: ""
   jira_project: ""
+  confluence_url: ""
   confluence_space: ""
 workflow:
   preserve_existing_stack: true

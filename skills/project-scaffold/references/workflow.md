@@ -4,6 +4,10 @@ Set this up in init and adopt so that coding agents follow it in every later ses
 
 List each connection, install and file below in the wizard summary or adoption map. Run them only after approval. The skills are third-party code that runs with the agent's permissions, so name their sources in the summary.
 
+## Project links
+
+AGENTS.md holds the Jira project URL and the Confluence space URL, because every agent reads it first. README.md links to both for people. If the project uses .scaffold.yaml, fill in `jira_url` and `confluence_url` there too. When a URL changes, update every copy and `docs/confluence.json`. Leave out the line for a tool the user declined.
+
 ## Jira setup
 
 1. Look for connected Atlassian tools that can read and create Jira issues. If there are none, give the user the command for their agent and wait for them to sign in. Sign-in uses the browser, so never ask for a password or token in chat.
@@ -14,9 +18,9 @@ List each connection, install and file below in the wizard summary or adoption m
    | Codex | `codex mcp add atlassian --url https://mcp.atlassian.com/v2/mcp` |
    | Others | Add `https://mcp.atlassian.com/v2/mcp` as an HTTP server using the [Atlassian guide](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/) |
 
-2. List the sites and projects the user can access. Ask which project to use, even if there is only one. Creating a new Jira project is a separate request.
+2. Use the project URL from the wizard, AGENTS.md or README.md, and check that the connection can open it. If there is no URL, ask for it, or list the sites and projects the user can access and ask which to use, even if there is only one. Creating a new Jira project is a separate request.
 3. Read the project's issue types and statuses. Do not assume that a status is called Done.
-4. Record the site, project key, issue type and the in-progress and done statuses in AGENTS.md. Approval of this setup allows agents to create, comment on and transition tickets for authorized work in that project only.
+4. Record the project URL, site, project key, issue type and the in-progress and done statuses in AGENTS.md. Approval of this setup allows agents to create, comment on and transition tickets for authorized work in that project only.
 5. Create tickets for approved roadmap tasks when work on them starts, unless the user asks for the whole backlog up front. Record each key beside its task in ROADMAP.md.
 
 If the connection cannot be completed, finish the other setup, record Jira as a blocker in ROADMAP.md and tell the user. Do not start implementation without a ticket unless the user agrees to it. Never report a ticket that was not created.

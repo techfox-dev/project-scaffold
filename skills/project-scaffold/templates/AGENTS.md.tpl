@@ -18,8 +18,9 @@ Work within the requested scope. Do not publish, change production or spend mone
 
 ## Jira
 
-Site: [site]. Project: [key]. Issue type: [type]. In progress: [status]. Done: [status]. Use the Atlassian MCP server.
+Project URL: [Jira project URL or not set]. Site: [site]. Project: [key]. Issue type: [type]. In progress: [status]. Done: [status]. Use the Atlassian MCP server.
 
+- If the project URL is not set, ask the user for it before creating tickets. Save it here and in README.md.
 - Before starting any new feature, fix or change, find its ticket or create one with the goal and acceptance criteria. Search first to avoid duplicates. Move it to in progress and record its key in ROADMAP.md.
 - Test the change against the acceptance criteria. Never mark a ticket done with failing or unrun checks.
 - Before marking it done, document the ticket: what changed, the commit or pull request, how it was tested with results, screenshots for UI work, and anything skipped or left open.
@@ -29,8 +30,9 @@ Site: [site]. Project: [key]. Issue type: [type]. In progress: [status]. Done: [
 
 ## Confluence
 
-Space: [space link]. Page IDs are in docs/confluence.json. The repository is the source of truth.
+Space URL: [Confluence space URL or not set]. Page IDs are in docs/confluence.json. The repository is the source of truth.
 
+- If the space URL is not set, ask the user for it before the first sync. Save it here and in README.md.
 - Record each consequential decision on the Decisions page when it is made, with its reason.
 - After a merge, copy every changed project Markdown file to its page. Copy the text exactly, add the source path and commit at the top, and set the version message to "Synced from [commit]". Create a page for each new file and record its ID.
 - If a page was edited by hand since the last sync, do not overwrite it. Show the user the difference first.
