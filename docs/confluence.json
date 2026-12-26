@@ -1,0 +1,13 @@
+{
+  "site": "techfox.atlassian.net",
+  "space": "PSAS",
+  "pages": { "hub": "295358", "decisions": "327811", "updates": "295417", "documents": "66566" },
+  "files": {
+    "HANDOFF.md": "66655",
+    "README.md": "66588",
+    "CHANGELOG.md": "295440",
+    "ROADMAP.md": "295458",
+    "AGENTS.md": "327830",
+    "tests/scenarios.md": "327854"
+  }
+}

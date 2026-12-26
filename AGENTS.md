@@ -19,7 +19,8 @@ Project URL: https://techfox.atlassian.net/jira/software/projects/PSAS/boards/17
 
 Space URL: https://techfox.atlassian.net/wiki/spaces/PSAS/overview. The repository is the source of truth.
 
-- The hub page and document copies are not set up yet. Get approval before creating them, then record the page IDs in `docs/confluence.json`.
+- Page IDs are in `docs/confluence.json`. After a merge, update the page of every listed file that changed, the hub and the Updates page.
+- The skill's own files under `skills/` are not copied. The Repository documents page links to them.
 - Follow the copying rules in [Confluence and handoff](skills/project-scaffold/references/handoff.md).
 
 ## Working style
