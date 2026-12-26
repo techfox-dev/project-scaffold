@@ -1,19 +1,31 @@
-version: "1.0.0"
+version: "1.1.0"
 project:
   name: ""
   mode: auto
+  repository: ""
 frontend:
   framework: ""
   rendering: ""
-  mobile: ""
+  mobile: []
 styling:
+  css: tailwind
   components: ""
 backend:
   profile: ""
-  authentication: ""
+  language: ""
+  framework: ""
+  runtime: ""
+  api_style: ""
+  database: ""
   orm: ""
+  authentication: ""
+services:
+  email: ""
+  storage: ""
+  payments: ""
 deployment:
   target: ""
+  docker: ""
 documentation:
   strategy: standardize
 workflow:

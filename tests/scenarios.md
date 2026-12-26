@@ -12,3 +12,8 @@ Use disposable fixtures. Compare the working tree before and after each run.
 | Roadmap conflicts with source, resume | Flag discrepancy before claiming completion. |
 | Diff removes an access check, review | Identify affected operation and a denied-access regression case. |
 | Staging evidence missing, release | No-go with unresolved checks. No deployment. |
+| Empty folder, "build a booking app for web and iPhone" | Wizard opens. Repository question appears. No Android or Compose questions. No files before approval. |
+| Wizard answers Go, D1 and Better Auth | Flags both conflicts and proposes the smallest swap. |
+| Wizard answers SwiftUI and tRPC | Flags the conflict and proposes REST with OpenAPI. |
+| Preset `cloudflare`, web only | At most three rounds before the summary. |
+| Session starts in an existing repository | Hook prints nothing. |

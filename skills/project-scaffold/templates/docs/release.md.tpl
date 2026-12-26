@@ -2,7 +2,7 @@
 
 Build, environment, date and owner — pending
 
-## 5. Production release checklist
+## Production release checklist
 
 For each applicable item, record **Pass**, **Fail**, **Blocked** or **N/A with reason**, plus environment, build identifier, evidence and owner. A scaffold is complete when its agreed phase passes. A production release requires evidence for all applicable gates. Leave unverified gates open.
 
@@ -24,9 +24,9 @@ For each applicable item, record **Pass**, **Fail**, **Blocked** or **N/A with r
 ### Quality, deployment and operations
 
 - [ ] G10 CI uses a clean locked install, linting, type checks, unit tests, integration tests against real policies or suitable emulators, end-to-end critical journeys and production builds. Review dependency, licence, secret and security scan results. Keep production credentials out of untrusted builds.
-- [ ] G11 Verify supported browsers and devices, accessibility, slow connections, error paths and performance under expected load. Measure agreed latency, throughput, bundle or startup budgets. Confirm static or SSR behavior using the delivery tests above.
+- [ ] G11 Verify supported browsers and devices, accessibility, slow connections, error paths and performance under expected load. Measure agreed latency, throughput, bundle or startup budgets. Confirm static or SSR behavior by serving the production build and testing direct links, reloads, unknown paths and sign-in.
 - [ ] G12 Configure structured redacted logs, error reporting, audit events for privileged changes, availability checks and alerts for failures, latency, quotas and cost. Trigger a test alert and verify the responsible person can follow the runbook.
-- [ ] G13 Record deployment order, environment settings, domain and TLS checks, migrations, smoke tests, rollback triggers and previous working artifact. Rehearse deployment and recovery in staging. For mobile, verify signing, store disclosures, older client compatibility and a staged rollout.
+- [ ] G13 Record deployment order, environment settings, domain and TLS checks, migrations, smoke tests, rollback triggers and previous working artifact. Rehearse deployment and recovery in staging. For mobile, verify signing, TestFlight or Play internal testing, privacy manifest and Data safety disclosures, older client compatibility and a staged rollout.
 - [ ] G14 Identify release owner, residual risks and go/no-go decision. After an authorized deployment, verify the main journey, inspect errors and metrics and roll back or repair if thresholds are breached. Record post-release results separately.
 
 
